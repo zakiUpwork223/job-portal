@@ -1,0 +1,10 @@
+.LeftBox {
+  width: 300px;
+  height: auto;
+  border-radius: 20px;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  margin-top: 40px;
+}

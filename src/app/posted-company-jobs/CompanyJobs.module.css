@@ -1,0 +1,61 @@
+.header p {
+  color: var(--text-primary);
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.header {
+  margin-bottom: 35px;
+}
+
+.headerOptions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.headerOptions {
+  color: var(--text-color-3);
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.headerOptions div {
+  display: flex;
+  align-items: center;
+}
+/*
+  .heroInputDropCon :focus {
+    outline: none;
+    border: none;
+  } */
+
+.heroInputDrop {
+  height: 50px;
+  border-radius: 4px;
+  backdrop-filter: blur(6px);
+  border: 0px;
+  font-size: 14px;
+  width: auto;
+  padding: 13px 20px 13px 35px;
+  justify-content: center;
+  align-items: center;
+  gap: 9.149px;
+  background: transparent;
+  color: var(--text-primary);
+}
+
+.heroInputDropCon {
+  position: relative;
+  margin-left: 13px;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #ffffff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+}

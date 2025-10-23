@@ -1,0 +1,37 @@
+.navBar {
+  padding: 10px 70px 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #016B36;
+}
+
+.logo {
+  width: 90px;
+  height: 45px;
+}
+
+.btnsWraper Button:first-child {
+  margin-right: 10px;
+}
+
+
+
+@media screen and (max-width: 768px) {
+
+  .navBar {
+    padding: 20px 50px;
+  }
+
+  .logo {
+    width: 100px !important;
+    height: 35px;
+  }
+}
+
+@media screen and (max-width: 550px) {
+
+  .navBar {
+    padding: 10px 20px;
+  }
+}

@@ -1,0 +1,72 @@
+.JobPackages {
+  padding: 50px 150px;
+  background-color: var(--bg-grey-2);
+}
+
+.header p {
+  color: var(--text-primary);
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.header {
+  margin-bottom: 35px;
+}
+
+.headerOptions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.headerOptions {
+  color: var(--text-color-3);
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.headerOptions div {
+  display: flex;
+  align-items: center;
+}
+
+.heroInputDropCon :focus {
+  outline: none;
+  border: none;
+}
+
+.heroInputDrop {
+  height: 50px;
+  border-radius: 4px;
+  backdrop-filter: blur(6px);
+  border: 0px;
+  font-size: 14px;
+  width: auto;
+  padding: 13px 20px 13px 35px;
+  justify-content: center;
+  align-items: center;
+  gap: 9.149px;
+  background: transparent;
+  color: var(--text-primary);
+}
+
+.heroInputDropCon {
+  position: relative;
+  margin-left: 13px;
+}
+
+.cardWraper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px 60px;
+}
+
+@media (max-width: 1400px) {
+  .JobPackages {
+    padding: 50px 100px;
+  }
+
+  .cardWraper {
+    gap: 20px 30px;
+  }
+}

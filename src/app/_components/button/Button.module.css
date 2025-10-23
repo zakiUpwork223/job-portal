@@ -1,0 +1,13 @@
+.button {
+  font-weight: 500px;
+  font-size: 18px;
+  padding: 20px 30px;
+}
+
+@media screen and (max-width: 1400px) {
+  .button {
+    font-weight: 400px;
+    font-size: 14px;
+    padding: 13px 15px;
+  }
+}

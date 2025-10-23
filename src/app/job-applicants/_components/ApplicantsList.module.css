@@ -1,0 +1,32 @@
+
+.applicanDetail{
+  display: flex;
+  padding: 30px;
+}
+.applicantBio{
+  margin-left: 20px;
+}
+.dateTime{
+  display: flex;
+  flex-direction: row;
+  margin-left: 440px;
+}
+
+.applicantContent{
+width: 700px;
+margin-left: 30px;
+font-size: 20px;
+font-weight: 400;
+}
+
+@media only screen and (max-width: 1410px) {
+ .dateTime{
+  display: flex;
+  flex-direction: row;
+  margin-left: auto;
+}
+.applicantContent{
+width: auto;
+margin-right: 30px;
+}
+}

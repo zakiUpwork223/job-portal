@@ -1,0 +1,70 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins&display=swap");
+:root {
+  --text-primary: #08111f;
+  --text-primary-1: #fff;
+
+  --text-grey-1: #888888;
+  --text-grey-2: #7a7a7a;
+  --text-color-3: #999fa9;
+  --text-color-4: #626973;
+  --text-color-5: #888888;
+  --text-color-6: #333;
+  --text-color-7: #016c36;
+  --text-color-8: rgba(0, 0, 0, 0.21);
+
+  --bg-primary: #fff;
+  --bg-dark: #08111f;
+  --bg-green-1: #016c36;
+  --bg-green-2: rgba(1, 107, 54, 0.7);
+  --bg-green-3: #016b36;
+  --bg-green-4: #8fd3b1;
+  --bg-green-5: #4ae115;
+  --bg-yellow: #ffa41b;
+  --bg-grey-1: rgba(217, 217, 217, 0.26);
+  --bg-grey-2: #f3f3f3;
+
+  --border-dark-1: 1px solid #08111f;
+  --border-white: 1px solid #fff;
+  --border-lite-1: 1px solid #888;
+  --border-lite-2: 1px solid #eee;
+  --border-lite-3: 1px solid #ccc;
+  --border-lite-4: 1px solid #c2c2c2;
+  --border-green-1: 1px solid #016c36;
+
+  --box-shadow: 0px 2.77037px 11px 0px rgba(0, 0, 0, 0.02),
+    0px 13.0963px 43px 0px rgba(0, 0, 0, 0.02),
+    0px 34px 135px 0px rgba(0, 0, 0, 0.04);
+  --box-shadow-1: 0px 0px 12.50955px -3.45091px rgba(0, 0, 0, 0.25);
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  background-color: rgba(230, 243, 236, 1);
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  color: var(--text-primary);
+  /* background: var(--bg-primary); */
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+button {
+  cursor: pointer;
+}
+
+ul {
+  list-style-type: none;
+}

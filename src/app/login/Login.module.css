@@ -1,0 +1,281 @@
+.login {
+  background-color: var(--bg-primary);
+  display: flex;
+  height: auto;
+}
+
+
+.loginDetails {
+  width: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: var(--text-color-6);
+  margin-top: 50px;
+
+}
+
+.loginDetails h2 {
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.loginDetails p {
+  font-size: 23px;
+  font-weight: 400;
+  margin: 10px 0 40px;
+}
+
+.loginDetails div {
+  width: 400px;
+}
+
+.loginDetails>div>* {
+  margin-bottom: 20px;
+}
+
+.forgotPassDetails {
+  width: 30%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  color: var(--text-color-6);
+  margin-left: 150px;
+}
+
+.forgotPassDetails h2 {
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.forgotPassDetails p {
+  font-size: 23px;
+  font-weight: 500;
+  margin: 10px 0 40px;
+  width: 480px;
+}
+
+.forgotPassDetails div {
+  width: 400px;
+}
+
+.forgotPassDetails>div>* {
+  margin-bottom: 20px;
+}
+
+.resetPassword {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.resetPassword h2 {
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.resetPassword p {
+  font-size: 23px;
+  font-weight: 400;
+  margin: 10px 0 40px;
+}
+
+.resetPassword div {
+  width: 400px;
+}
+
+.resetPassword>div>* {
+  margin-bottom: 20px;
+}
+
+.input {
+  border: var(--border-lite-2);
+  border-radius: 18px;
+  padding: 15px 30px;
+  display: flex;
+  align-items: center;
+}
+
+.fieldsIcon {
+  width: 30px;
+  height: 30px;
+  margin-right: 10px;
+}
+
+.link {
+  width: 100%;
+  font-size: 16px !important;
+  opacity: 0.9 !important;
+  margin-left: 20px !important;
+  color: blue;
+  cursor: pointer;
+}
+
+.orDiv {
+  display: flex;
+  justify-content: center;
+}
+
+.orText {
+  width: 100%;
+  font-size: 20px !important;
+  text-align: center;
+  margin-top: 20px !important;
+  margin-bottom: 0% !important;
+}
+
+.alreadyText {
+  font-size: 15px !important;
+}
+
+.signupBox {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.signupText {
+  opacity: 0.9 !important;
+  margin-left: 10px !important;
+  color: blue;
+  font-size: 18px !important;
+  cursor: pointer;
+}
+
+.errorMessage {
+  color: red;
+  padding-left: 20px;
+}
+
+@media (max-width: 1440px) {
+  .login {
+    gap: 0 4%;
+  }
+
+  .loginDetails {
+    margin-bottom: 20px;
+  }
+
+  .loginDetails h2 {
+    font-size: 28px;
+  }
+
+  .loginDetails p {
+    font-size: 20px;
+    margin: 8px 0 30px;
+  }
+
+  .loginDetails div {
+    width: 250px;
+  }
+
+  .loginDetails>div>* {
+    margin-bottom: 15px;
+  }
+
+  .forgotPassDetails {
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+  }
+
+  .forgotPassDetails p {
+    font-size: 20px;
+    font-weight: 500;
+    width: 400px;
+  }
+
+  .fieldsIcon {
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+  }
+
+  .link {
+    font-size: 15px !important;
+  }
+}
+
+@media (max-width : 1200px) {
+  .forgotPassDetails {
+    display: flex;
+    flex-direction: column;
+    margin-left: 10px;
+  }
+
+  .forgotPassDetails p {
+    font-size: 18px;
+    font-weight: 500;
+    width: 300px;
+  }
+
+  .forgotPassDetails div {
+    width: 300px;
+  }
+}
+
+
+@media (max-width : 850px) {
+  .login {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    align-items: center;
+  }
+
+  .loginDetails {
+    width: 100%;
+    align-items: center;
+  }
+
+  .loginDetails div {
+    width: 300px;
+  }
+
+  .forgotPassDetails p {
+    font-size: 23px;
+    font-weight: 500;
+    width: 480px;
+  }
+
+  .forgotPassDetails {
+    width: 300px;
+    margin-left: 0px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+  }
+
+  .forgotPassDetails h2 {
+    font-size: 26px;
+    font-weight: 700;
+  }
+
+  .forgotPassDetails div {
+    width: 400px;
+  }
+}
+
+@media (max-width : 650px) {
+  .forgotPassDetails {
+    width: 330px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    align-items: center;
+  }
+
+  
+  .forgotPassDetails p {
+    font-size: 20px;
+    font-weight: 500;
+    margin: 10px 0 40px;
+    width: 300px;
+  }
+
+  .forgotPassDetails div {
+    width: 300px;
+  }
+
+
+}

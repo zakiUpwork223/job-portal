@@ -1,0 +1,166 @@
+.inputWraper {
+  padding: 14px 13px 14px 30px;
+  background-color: var(--bg-primary);
+  border-radius: 8px;
+  max-width: 800px;
+  /* margin-right: 100px; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.searchDiv {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.inputText {
+  background: transparent;
+  border: none;
+  height: 20px;
+  margin-left: 10px;
+  width: 190px;
+  font-size: 20px;
+}
+
+.border {
+  width: 2px;
+  height: 30px;
+  border-right: 1px solid #e7e6e6;
+}
+
+.inputText::placeholder {
+  color: var(--text-grey-1);
+}
+
+.inputText:focus {
+  outline: none;
+  border: none;
+}
+
+.icon {
+  width: 24px;
+}
+
+.heroInputDropCon :focus {
+  outline: none;
+  border: none;
+}
+
+
+.heroInputDrop {
+  width: 320px;
+  height: 50px;
+  border-radius: 4px;
+  backdrop-filter: blur(6px);
+  padding: 16px 0px 15px 26px;
+  border: 0px;
+  font-size: 20px;
+  color: var(--white-color);
+}
+
+.heroInputDrop {
+  width: auto;
+  display: inline-flex;
+  padding: 13px 20px 13px 35px;
+  justify-content: center;
+  align-items: center;
+  gap: 9.149px;
+  background: transparent;
+  color: var(--text-grey-1);
+}
+
+.heroInputDropCon {
+  position: relative;
+  margin-left: 13px;
+}
+
+.heroInputDropIcon {
+  width: 20px !important;
+  height: 20px;
+  position: absolute;
+  top: 15px;
+  left: 10px;
+  z-index: 2;
+}
+
+.heroSearchIcon {
+  width: 16px !important;
+  height: 16px;
+  margin-right: 8px;
+}
+
+@media (min-width:992px) and (max-width: 1200px) {
+
+  .inputWraper {
+    padding: 8px 8px 8px 15px;
+    max-width: 660px;
+  }
+}
+
+@media (min-width:768px) and (max-width: 992px) {
+
+  .inputWraper {
+    padding: 12px 10px 12px 25px;
+    max-width: 660px;
+  }
+
+  .inputText {
+    width: 170px;
+    font-size: 18px;
+  }
+
+  .heroInputDrop {
+    width: 200px;
+    font-size: 18px;
+  }
+}
+
+@media (min-width:500px) and (max-width: 768px) {
+
+  .inputWraper {
+    padding: 6px;
+    max-width: 600px;
+    margin-right: 0px;
+  }
+
+  .inputText {
+    width: 150px;
+    font-size: 16px;
+  }
+
+  .heroInputDrop {
+    width: 200px;
+    margin-right: 10px;
+    font-size: 16px;
+  }
+
+}
+
+@media (max-width: 500px) {
+
+  .inputWraper {
+    padding: 10px;
+    border-radius: 4px;
+    margin-right: 0px;
+    flex-direction: column;
+  }
+
+  .searchDiv {
+    margin-top: 10px;
+  }
+
+  .inputText {
+    width: 150px;
+    font-size: 16px;
+  }
+
+  .heroInputDrop {
+    width: 200px;
+    margin-right: 10px;
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+
+}

@@ -1,0 +1,134 @@
+.h1 {
+  font-weight: 400;
+}
+
+.editProfileForm {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  /* background-color: #f5f5f5; */
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.formGroup {
+  margin-bottom: 20px;
+}
+
+.label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.inputField {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.passwordField {
+  display: flex;
+  align-items: center;
+}
+
+.button {
+  margin-left: 10px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.submitButton {
+  background-color: #28a745;
+}
+
+.cancelButton {
+  background-color: #dc3545;
+}
+
+.imageContainer {
+  position: relative;
+  width: 100%;
+  height: 0;
+  padding-bottom: 50%;
+}
+
+.overlayWrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.backgroundImage,
+.overlayImage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.overlayImageContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btnWrap {
+  width: 180px !important;
+  height: 60px !important;
+  display: flex !important;
+  justify-content: end !important;
+}
+
+@media (max-width: 1500px) {
+  /* profile Card  */
+  .ProfileContainer {
+    width: 300px !important;
+    height: 580px !important;
+  }
+
+  .avtar {
+    width: 120px !important;
+    height: 120px !important;
+  }
+
+  /* Protfolio Card  */
+
+  .ProtfolioContainer {
+    width: 300px !important;
+  }
+
+  /* Head  */
+  .headH6,
+  .headTitle {
+    width: 140px !important;
+    font-size: 17px !important;
+  }
+
+  .btnWrap {
+    width: 150px !important;
+    height: 60px !important;
+  }
+}
+
+@media (max-width: 1400px) {
+  .btnWrap {
+    width: 120px !important;
+    height: 40px !important;
+  }
+}
+
+@media (max-width: 1300px) {
+  /* Edit profile form  */
+  .textField,
+  .textLast {
+    width: 250px !important;
+  }
+}

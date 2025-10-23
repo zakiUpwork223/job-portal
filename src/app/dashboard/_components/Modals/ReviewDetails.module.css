@@ -1,0 +1,145 @@
+@media only screen and (max-width: 1500px) {
+  .modalwidth {
+    width: 800px;
+  }
+
+  .header {
+    font-size: 22px;
+  }
+
+  .review {
+    font-size: 18px;
+    padding-top: 10px;
+  }
+
+  .subheading {
+    font-size: 14px;
+    padding: 1px;
+  }
+
+  .divider {
+    padding-top: 5px;
+  }
+
+  .info {
+    font-size: 16px;
+  }
+
+  .avatar {
+    height: 45px;
+    width: 45px;
+  }
+
+  .listprimary {
+    padding: 0px;
+  }
+
+  .detail {
+    padding: 0px;
+  }
+
+  .resume {
+    font-size: 16px;
+  }
+
+  .pdf {
+    padding: 0px;
+  }
+
+  .pic {
+    height: 55px;
+    width: 55px;
+  }
+
+  .primary {
+    padding: 0px;
+  }
+
+  .divider1 {
+    padding: 1px;
+  }
+
+  .footer {
+    font-size: 12px;
+  }
+
+  .submit {
+    width: 170px;
+  }
+
+  .buttontext {
+    font-size: 12px;
+  }
+}
+
+
+@media only screen and (max-width: 900px) {
+  .modalwidth {
+    width: 600px;
+    height: auto;
+  }
+
+  .header {
+    font-size: 18px;
+  }
+
+  .review {
+    font-size: 14px;
+  }
+
+  .subheading {
+    font-size: 12px;
+    padding: 1px;
+  }
+
+  .divider {
+    padding: 4px;
+  }
+
+  .info {
+    font-size: 12px;
+  }
+
+  .detail {
+    padding: 0px;
+    font-size: 10px;
+  }
+
+  .resume {
+    font-size: 14px;
+  }
+
+  .updateline {
+    font-size: 10px;
+  }
+
+  .pdf {
+    padding-top: 5px;
+  }
+
+  .pic {
+    height: 50px;
+    width: 50px;
+  }
+
+  .primary {
+    padding: 0px;
+    font-size: 10px;
+  }
+
+  .divider1 {
+    padding: 0px;
+  }
+
+  .footer {
+    font-size: 11px;
+  }
+
+  .submit {
+    width: 130px;
+  }
+
+  .buttontext {
+    font-size: 09px;
+  }
+}

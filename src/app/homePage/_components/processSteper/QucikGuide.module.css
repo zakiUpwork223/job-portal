@@ -1,0 +1,192 @@
+.quickGuild {
+  margin: 5% 6% 0 10%;
+  display: flex;
+  gap: 5%;
+}
+
+.steper {
+  width: 50%;
+}
+
+.heading {
+  color: var(--text-primary);
+  font-size: 48px;
+  margin-bottom: 50px;
+}
+
+/* Step styling :start  */
+
+.stepWraper {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.count {
+  background-color: var(--bg-green-2);
+  color: var(--text-primary-1);
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 15px;
+  height: 50px;
+  width: 50px;
+}
+
+.contentWraper {
+  width: 100%;
+}
+
+.headAero {
+  display: flex;
+  justify-content: space-between;
+  align-content: space-between;
+}
+
+.heading1 {
+  font-size: 24px;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.para {
+  color: var(--text-grey-2);
+  font-size: 20px;
+  font-weight: 400;
+}
+
+/* Step styling : end  */
+
+
+/* Form styling : start  */
+
+.formParent {
+  width: 50%;
+  max-width: 800px;
+  position: relative;
+}
+
+.bgForm {
+  width: 100%;
+  height: 100%;
+}
+
+.form {
+  background: var(--bg-primary);
+  position: absolute;
+  bottom: 0;
+  margin: 0 10%;
+  padding: 50px;
+  border-radius: 6px 6px 0px 0px;
+}
+
+.form h3 {
+  color: var(--text-primary);
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.inputWraper1 {
+  gap: 20px;
+}
+
+@media (min-width:1200px) and (max-width: 1400px) {
+  .heading {
+    margin-bottom: 35px;
+    font-size: 40px;
+  }
+
+  .heading1 {
+    font-size: 20px;
+  }
+
+  .para {
+    font-size: 18px;
+    margin-top: 0px;
+  }
+
+  .count {
+    margin-right: 15px;
+    height: 40px;
+    width: 40px;
+  }
+}
+
+
+@media (min-width:992px) and (max-width: 1200px) {
+
+  .quickGuild {
+    margin: 2% 6% 0 10%;
+  }
+
+  .heading {
+    margin-bottom: 35px;
+    font-size: 34px;
+  }
+
+  .heading1 {
+    font-size: 18px;
+  }
+
+  .para {
+    font-size: 16px;
+    margin-top: 0px;
+  }
+
+  .count {
+    margin-right: 10px;
+    height: 35px;
+    width: 35px;
+    font-size: 14px;
+  }
+
+  .form h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .form {
+    bottom: 17%;
+    margin: 0 10%;
+    padding: 30px;
+    border-radius: 6px;
+  }
+}
+
+@media (min-width:768px) and (max-width: 992px) {
+
+  .heading {
+    margin-bottom: 30px;
+    font-size: 24px;
+  }
+
+  .heading1 {
+    font-size: 16px;
+  }
+
+  .para {
+    font-size: 14px;
+    margin: 0px;
+  }
+
+  .count {
+    margin-right: 6px;
+    height: 30px;
+    width: 30px;
+    font-size: 12px;
+  }
+
+  .form h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+
+  .form {
+    bottom: 17%;
+    margin: 0 5%;
+    padding: 20px;
+    border-radius: 6px;
+  }
+
+}

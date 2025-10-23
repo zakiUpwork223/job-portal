@@ -1,0 +1,272 @@
+.layout {
+  background-color: var(--bg-primary);
+  display: flex;
+}
+
+.contentContainer {
+  width: 40%;
+  color: var(--text-color-6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.infoBlock{
+  width: 100%;
+}
+
+.subContainer {
+  width: 400px;
+}
+
+.profileWraper {
+  text-align: center;
+}
+
+.profile1,
+.profile2 {
+  width: 160px;
+  height: 160px;
+  margin-bottom: 35px;
+}
+
+.head {
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.para {
+  font-size: 23px;
+  font-weight: 400;
+  margin: 10px 0 40px;
+}
+
+/* First Step of Create acount styling :: start  */
+.firstStep>* {
+  margin-bottom: 20px;
+}
+
+.stepDots {
+  width: 100%;
+  margin: 10px 0;
+}
+
+/* First Step of Create acount styling :: end  */
+
+/* Second Step of Create acount styling :: start  */
+.wrapBtn {
+  position: relative;
+}
+
+.addMore {
+  position: absolute;
+  width: 25px;
+  top: 15px;
+  right: -38px;
+}
+
+.heroInputDropCon :focus {
+  outline: none;
+}
+
+.heroInputDrop {
+  border-radius: 5px;
+  color: var(--text-color-6) !important;
+  border: var(--border-lite-3);
+  font-size: 16px;
+  width: 100%;
+  padding: 20px 30px;
+}
+
+.errorMessage {
+  color: red;
+}
+
+/* Second Step of Create acount styling :: end  */
+
+/* third Step of Create acount styling :: start  */
+.viewDetails {
+  width: 450px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--text-primary);
+}
+
+.userDetails {
+  text-align: center;
+}
+
+.profile2 {
+  border: 2.5px dashed var(--bg-green-1);
+  border-radius: 50%;
+  padding: 4px;
+}
+
+.userData {
+  border-radius: 20px;
+  box-shadow: var(--box-shadow-1);
+  padding: 75px 40px 20px;
+  margin: 20px 0 50px;
+  width: 100%;
+}
+
+.infoBlock {
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.infoBlock div {
+  background-color: var(--bg-grey-1);
+  border-radius: 15px;
+  padding: 2px 13px;
+  margin: 10px 0 25px;
+}
+
+.bio {
+  padding: 15px !important;
+}
+
+.moreInfo {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.btn {
+  width: 100%;
+}
+
+
+.orDiv {
+  display: flex;
+  justify-content: center;
+}
+
+.orText {
+  width: 100%;
+  font-size: 20px !important;
+  text-align: center;
+  margin-top: 20px !important;
+  margin-bottom: 0% !important;
+}
+
+
+.alreadyText {
+  font-size: 18px !important;
+}
+
+.signupBox {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px !important;
+}
+
+.signupText {
+  opacity: 0.9 !important;
+  margin-left: 10px !important;
+  color: blue;
+  font-size: 18px !important;
+  cursor: pointer;
+}
+
+/* third Step of Create acount styling :: end  */
+
+
+@media (max-width: 1500px) {
+  .subContainer {
+    width: 350px;
+  }
+}
+
+@media (max-width: 1400px) {
+  .subContainer {
+    width: 260px;
+  }
+
+  .profile1,
+  .profile2 {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 25px;
+  }
+
+  .profile2 {
+    margin-bottom: 10px;
+  }
+
+  .head {
+    font-size: 24px;
+  }
+
+  .para {
+    font-size: 18px;
+    margin: 10px 0 20px;
+  }
+
+  .firstStep>* {
+    margin-bottom: 10px;
+  }
+
+  .stepDots {
+    height: 10px;
+  }
+
+  .heroInputDrop {
+    font-size: 14px;
+    padding: 12px 15px;
+  }
+
+  .addMore {
+    width: 18px;
+    top: 10px;
+    right: -25px;
+  }
+
+  .viewDetails {
+    width: 100%;
+  }
+
+  .userData {
+    padding: 35px 30px 15px;
+    margin: 20px 0 30px;
+  }
+
+  .infoBlock {
+    font-size: 15px;
+  }
+
+  .infoBlock div {
+    margin: 8px 0 15px;
+  }
+
+  .moreInfo {
+    margin-top: 40px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width : 850px) {
+  .layout {
+    background-color: var(--bg-primary);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .contentContainer {
+    margin-top: 50px;
+    width: 400px;
+  }
+  .subContainer {
+    width: 100%;
+    margin-bottom:  30px;
+  }
+}
+@media (max-width : 450px) {
+.contentContainer{
+  width: 300px;
+}
+}

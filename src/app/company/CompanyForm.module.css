@@ -1,0 +1,204 @@
+@media only screen and (max-width: 1850px) {
+    .background {
+      width: 100%;
+      height: auto;
+      margin: 0px;
+    }
+  
+    .color {
+      width: 100%;
+      padding: 50px;
+    }
+  
+    .topic {
+      font-size: 18px;
+    }
+  
+    .head {
+      font-size: 16px;
+    }
+  
+    .divider {
+      width: 100px;
+    }
+  
+    .name {
+      width: 500px;
+    }
+  
+    .link {
+      width: 500px;
+    }
+  
+    .more {
+      font-size: 14px;
+    }
+  
+    .website {
+      width: 500px;
+    }
+  
+    .website1 {
+      width: 500px;
+    }
+  
+    .industry {
+      width: 500px;
+    }
+  
+    .verify {
+      width: 500px;
+      font-size: 16px;
+    }
+  
+    .organizationsize {
+  
+      width: 500px;
+    }
+  
+    .organizationtype {
+      width: 500px;
+    }
+  
+    .upload {
+      width: 500px;
+    }
+  
+    .tagline {
+      width: 500px;
+    }
+  
+    .button {
+      display: flex;
+      width: 150px;
+      height: 57px;
+      justify-content: center;
+      align-items: center;
+    }
+  
+    .end {
+      width: 420px;
+    }
+  
+    .maincard {
+      display: flex;
+    }
+  
+    .checkbox {
+      padding-left: 0px;
+    }
+  
+    .card1 {
+      width: 50%;
+      margin-left: 60px;
+    }
+  }
+  
+  @media only screen and (max-width: 1300px) {
+    .background {
+      width: 800px;
+      margin: 0px;
+    }
+  
+    .color {
+      width: 900px;
+      padding: 50px;
+    }
+  
+    .topic {
+      font-size: 14px;
+    }
+  
+    .head {
+      font-size: 12px;
+    }
+  
+    .divider {
+      width: 100px;
+    }
+  
+    .name {
+      width: 300px;
+    }
+  
+    .link {
+      width: 300px;
+    }
+  
+    .more {
+      font-size: 12px;
+    }
+  
+    .website {
+      width: 300px;
+    }
+  
+    .website1 {
+      width: 300px;
+    }
+  
+    .industry {
+      width: 300px;
+    }
+  
+    .verify {
+      width: 280px;
+      font-size: 13px;
+    }
+  
+    .checkboxes {
+      padding-right: 6px;
+    }
+  
+    .organizationsize {
+      width: 300px;
+    }
+  
+    .organizationtype {
+      width: 300px;
+    }
+  
+    .upload {
+      width: 300px;
+    }
+  
+    .tagline {
+      width: 300px;
+    }
+  
+    .button {
+      display: flex;
+      width: 140px;
+      height: 50px;
+      justify-content: center;
+      align-items: center;
+    }
+  
+    .end {
+      width: 280px;
+    }
+  
+    .maincard {
+      display: flex;
+      justify-content: space-around;
+      width: 760px;
+    }
+  
+    .checkbox {
+      padding-left: 0px;
+    }
+  
+    .card1 {
+      width: 300px;
+      padding: 0px;
+    }
+  
+    .end {
+      font-size: 13px;
+    }
+  
+    .end1 {
+      font-size: 13px;
+    }
+  
+  }

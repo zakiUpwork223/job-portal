@@ -1,0 +1,130 @@
+.HeroMain {
+  background-image: url(/Group5923.svg);
+  background-size: 100%;
+  background-repeat: no-repeat;
+  padding: 200px 0 240px 140px;
+  height: 100vh;
+}
+
+.heroContent {
+  margin: 0;
+}
+
+.heading {
+  font-size: 70px;
+  font-style: normal;
+  font-weight: 700;
+  width: 40%;
+}
+
+.subHead {
+  font-size: 20px;
+  font-weight: 400;
+  width: 40%;
+  margin: 45px 0;
+}
+
+@media screen and (max-width: 600px) {
+
+  .HeroMain {
+    padding: 70px 0;
+    text-align: center;
+    background-size: 100% 600px;
+
+  }
+
+  .heroContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+
+  .heading {
+    font-size: 24px;
+    width: 100%;
+  }
+
+  .subHead {
+    font-size: 16px;
+    width: 100%;
+    margin: 10px 0;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .HeroMain {
+    padding: 70px 0;
+    text-align: center;
+  }
+
+  .heroContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .heading {
+    font-size: 32px;
+    width: 70%;
+  }
+
+  .subHead {
+    font-size: 18px;
+    width: 70%;
+    margin: 10px 0;
+  }
+}
+
+
+@media (min-width:768px) and (max-width: 992px) {
+
+  .HeroMain {
+    padding: 100px 0 100px 100px;
+  }
+
+  .heading {
+    font-size: 40px;
+    width: 65%;
+  }
+
+  .subHead {
+    font-size: 20px;
+    width: 65%;
+    margin: 15px 0;
+  }
+}
+
+
+@media (min-width:992px) and (max-width: 1200px) {
+  .HeroMain {
+    padding: 100px 0 240px 120px;
+  }
+
+  .heading {
+    font-size: 55px;
+    width: 60%;
+  }
+
+  .subHead {
+    font-size: 18px;
+    width: 50%;
+    margin: 20px 0;
+  }
+}
+
+@media (min-width:1200px) and (max-width: 1400px) {
+  .heading {
+    font-size: 55px;
+    width: 50%;
+  }
+
+  .subHead {
+    font-size: 18px;
+    width: 50%;
+    margin: 15px 0;
+  }
+}

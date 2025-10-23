@@ -1,0 +1,45 @@
+.modalBox {
+  padding: 50px 40px 40px 50px;
+}
+
+.cinfo {
+  margin: 70px 0 30px;
+}
+
+.inputBox {
+  margin-bottom: 30px;
+}
+
+.button {
+  float: right;
+  margin-top: 50px;
+}
+
+@media (max-width: 1400px) {
+  .modalBox {
+    width: 600px;
+  }
+
+  .modalBox {
+    padding: 30px 40px 25px 40px;
+  }
+
+  .heading {
+    font-size: 22px;
+  }
+
+  .cinfo {
+    font-size: 18px;
+    margin: 20px 0 0;
+  }
+
+  .inputBox {
+    margin-bottom: 10px;
+  }
+
+  .button {
+    float: right;
+    margin-top: 20px;
+  }
+
+}

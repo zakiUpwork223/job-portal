@@ -1,0 +1,95 @@
+.inputWraper {
+    background-color: var(--bg-primary);
+    border-radius: 8px;
+    width: 100%;
+    height: 60px;
+    margin-top: 30px;
+    margin-left: 30px;
+    margin-right: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .searchDiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .inputText {
+    background: transparent;
+    border: none;
+    height: 20px;
+    margin-left: 10px;
+    width: 190px;
+    font-size: 20px;
+  }
+  
+  .border {
+    width: 2px;
+    height: 30px;
+    border-right: 1px solid #e7e6e6;
+  }
+  
+  .inputText::placeholder {
+    color: var(--text-grey-1);
+  }
+  
+  .inputText:focus {
+    outline: none;
+    border: none;
+  }
+  
+  .icon {
+    width: 24px;
+  }
+  
+  .heroInputDropCon :focus {
+    outline: none;
+    border: none;
+  }
+  
+  
+  .heroInputDrop {
+    width: 320px;
+    height: 50px;
+    border-radius: 4px;
+    backdrop-filter: blur(6px);
+    padding: 16px 0px 15px 26px;
+    border: 0px;
+    font-size: 20px;
+    color: var(--white-color);
+  }
+  
+  .heroInputDrop {
+    width: auto;
+    display: inline-flex;
+    padding: 13px 20px 13px 35px;
+    justify-content: center;
+    align-items: center;
+    gap: 9.149px;
+    background: transparent;
+    color: var(--text-grey-1);
+  }
+  
+  .heroInputDropCon {
+    position: relative;
+    margin-left: 13px;
+  }
+  
+  .heroInputDropIcon {
+    width: 20px !important;
+    height: 20px;
+    position: absolute;
+    top: 15px;
+    left: 10px;
+    z-index: 2;
+  }
+  
+  .heroSearchIcon {
+    width: 16px !important;
+    height: 16px;
+    margin-right: 8px;
+  }
+  

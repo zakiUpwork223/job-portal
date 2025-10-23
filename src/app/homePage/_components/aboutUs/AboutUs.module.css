@@ -1,0 +1,170 @@
+.bestTallent {
+  margin: 9% 6%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.heading {
+  color: var(--text-primary);
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 50px;
+  width: 100%;
+}
+
+/* Tallent card  */
+
+.card:hover {
+  box-shadow: 0px 2.7703704833984375px 11px 0px rgba(0, 0, 0, 0.02), 0px 13.096296310424805px 43px 0px rgba(0, 0, 0, 0.02), 0px 34px 135px 0px rgba(0, 0, 0, 0.04);
+}
+
+.card {
+  padding: 30px;
+  border: var(--border-lite-3);
+  border-radius: 6px;
+}
+
+.card div {
+  display: flex;
+  gap: 0 15px;
+}
+
+.prifilePic {
+  width: 64px;
+  height: 64px;
+  border-radius: 50px;
+}
+
+.nameStarWraper {
+  display: flex;
+  flex-direction: column;
+  font-size: 24px;
+}
+
+.discription {
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--text-grey-2);
+  margin: 30px 0;
+  width: 400px;
+  line-height: 180%;
+}
+
+.name {
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 7px;
+}
+
+.date {
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--text-grey-2);
+}
+
+.tallentCardWraper {
+  display: flex;
+  gap: 0 30px;
+}
+
+@media (min-width:1200px) and (max-width: 1400px) {
+  .heading {
+    font-size: 40px;
+    font-weight: 700;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .card div {
+    gap: 0 10px;
+  }
+
+  .prifilePic {
+    width: 48px;
+    height: 48px;
+  }
+
+  .nameStarWraper {
+    font-size: 18px;
+  }
+
+  .discription {
+    font-size: 17px;
+    margin: 20px 0;
+    width: 320px;
+    line-height: 140%;
+  }
+
+  .svgs svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .name {
+    margin-bottom: 3px;
+  }
+
+  .date {
+    font-size: 16px;
+    font-weight: 300;
+  }
+
+  .tallentCardWraper {
+    gap: 0 30px;
+  }
+
+}
+
+@media (min-width:992px) and (max-width: 1200px) {
+
+  .heading {
+    font-size: 34px;
+    font-weight: 700;
+  }
+
+  .card {
+    padding: 15px;
+  }
+
+  .card div {
+    gap: 0 10px;
+  }
+
+  .prifilePic {
+    width: 40px;
+    height: 40px;
+  }
+
+  .nameStarWraper {
+    font-size: 18px;
+  }
+
+  .discription {
+    font-size: 16px;
+    margin: 15px 0;
+    width: 300px;
+    line-height: 150%;
+  }
+
+  .svgs svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .name {
+    margin-bottom: 4px;
+  }
+
+  .date {
+    font-size: 14px;
+    font-weight: 300;
+  }
+
+  .tallentCardWraper {
+    gap: 0 30px;
+  }
+}

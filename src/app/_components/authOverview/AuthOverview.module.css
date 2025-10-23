@@ -1,0 +1,66 @@
+.authOverview {
+  width: 60%;
+  height: auto;
+  position: relative;
+}
+
+.image {
+  width: 100%;
+  height: auto;
+}
+
+.content {
+  position: absolute;
+  top: 70%;
+  left: 15%;
+  color: var(--text-primary-1);
+}
+
+.content h2 {
+  font-size: 50px;
+  font-weight: 700px;
+}
+
+.content p {
+  font-size: 24px;
+  font-weight: 500;
+  margin: 10px 0 50px;
+}
+
+.content div {
+  width: 180px;
+}
+
+
+@media (max-width: 1400px) {
+  .content {
+    top: 40%;
+    left: 10%;
+  }
+
+  .content h2 {
+    font-size: 34px;
+  }
+
+  .content p {
+    font-size: 18px;
+    margin: 10px 0 30px;
+  }
+
+}
+  
+
+@media (max-width : 850px){
+  .authOverview {
+    width: 100%;
+    height: auto;
+
+}
+.content {
+  position: absolute;
+  top: 60%;
+  left: 15%;
+  color: var(--text-primary-1);
+}
+
+}

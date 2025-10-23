@@ -1,0 +1,378 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider      = "prisma-client-js"
+  binaryTargets = ["native", "rhel-openssl-3.0.x"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id             String       @id @default(uuid())
+  firstName      String
+  middleName     String?
+  lastName       String?
+  email          String       @unique()
+  password       String?      @default("null")
+  mobilePhone    String?      @default("null")
+  whatsapp       String?
+  role           Role
+  profile        Profile?
+  socialAccounts Boolean      @default(false)
+  appliedJob     AppliedJob[]
+  created_at     DateTime     @default(now())
+  updated_at     DateTime     @updatedAt
+  company        Company[]
+  event          Event[]
+  posts          Post[]
+  likes          PostLikes[]
+  followers      CompanyFollowers[]
+  following     Connections[]    @relation("reciever")
+  followedBy    Connections[]    @relation("requester")
+  sender        Room[]           @relation("roomCreater")
+  chatReciever  Room[]           @relation("roomAccepter")
+  messages      Messages[]
+  companyMessages  CompanyMessages[]
+  companyRoomCreater   CompanyRoom[]   @relation("companyRoomCreater")
+  speakers  EventSpeakers[]
+  attendes  EventAttendes[]
+  notifications Notification[]
+  notificationRoom  NotificationRoom?
+}
+
+model Company {
+  id               String            @id @default(uuid())
+  name             String
+  email            String
+  website          String
+  industry         String
+  organizationSize String
+  organizationType OrganizationType?
+  logo             String
+  cover            String?
+  resume           String?
+  tagLine          String
+  User             User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+  userId           String
+  jobs             Job[]
+  followers        CompanyFollowers[]
+  companyMessages  CompanyMessages[]
+  posts          Post[]
+  likes          PostLikes[]
+  notifications Notification[]
+  companyRoomAccepter  CompanyRoom[]   @relation("companyRoomAccepter")
+}
+
+
+model Room {
+  id              String    @id @default(uuid())
+  roomCreater     User      @relation("roomCreater", fields: [roomCreaterId], references: [id])
+  roomCreaterId   String
+  roomAccepter    User      @relation("roomAccepter", fields: [roomAccepterId], references: [id])
+  roomAccepterId  String
+  messages        Messages[]
+  createdAt       DateTime         @default(now())
+  @@unique([roomCreaterId, roomAccepterId], name: "composite_key")
+}
+
+
+
+model Messages {
+  id              String    @id @default(uuid())
+  Room    Room @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  roomId  String
+  User    User @relation(fields: [author], references: [id], onDelete: Cascade)
+  author  String
+  time    String
+  message String
+  file    String?
+  createdAt       DateTime         @default(now())
+  notifications Notification[]
+}
+
+model CompanyRoom {
+  id                     String    @id @default(uuid())
+  companyRoomCreater     User      @relation("companyRoomCreater", fields: [companyRoomCreaterId], references: [id])
+  companyRoomCreaterId   String
+  companyRoomAccepter    Company      @relation("companyRoomAccepter", fields: [companyRoomAccepterId], references: [id])
+  companyRoomAccepterId  String
+  messages        CompanyMessages[]
+  createdAt       DateTime         @default(now())
+  @@unique([companyRoomCreaterId, companyRoomAccepterId], name: "composite_key")
+}
+
+
+
+model CompanyMessages {
+  id              String    @id @default(uuid())
+  Room    CompanyRoom @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  roomId  String
+  type    String
+  User    User @relation(fields: [author], references: [id], onDelete: Cascade)
+  author  String
+  Company    Company @relation(fields: [company], references: [id], onDelete: Cascade)
+  company  String
+  time    String
+  message String
+  file    String?
+  createdAt       DateTime         @default(now())
+}
+
+model NotificationRoom {
+  id            String   @id @default(uuid())
+  User          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  userId        String   @unique
+  notifications Notification[]
+}
+
+model Notification {
+  id            String   @id @default(uuid())
+  type          NotificationType
+  userId        String?
+  roomId        String
+  userRoomId    String?
+  eventId       String?
+  messageId     String?
+  connectionId  String?
+  companyId  String?
+  read          Boolean  @default(false)
+  createdAt     DateTime @default(now())
+
+  // Relations
+  user          User?    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  notificationRoom  NotificationRoom?    @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  event         Event?   @relation(fields: [eventId], references: [id], onDelete: Cascade)
+  message       Messages? @relation(fields: [messageId], references: [id], onDelete: Cascade)
+  connection    Connections? @relation(fields: [connectionId], references: [id], onDelete: Cascade)
+  company       Company? @relation(fields: [companyId], references: [id], onDelete: Cascade)
+}
+
+enum NotificationType {
+  MESSAGE
+  EVENT
+  CONNECTION_REQUEST
+  CONNECTION_APPROVAL
+}
+
+model Profile {
+  id              String           @id @default(uuid())
+  bio             String?
+  headTitle       String?
+  availability    Boolean?         @default(false)
+  avatar          String?
+  resume          String?
+  cover           String?
+  education       Education[]
+  work_experience WorkExperience[]
+  User            User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  userId          String           @unique
+  address         UserAddress?
+  createdAt       DateTime         @default(now())
+  updatedAt       DateTime         @updatedAt
+}
+
+enum ConnectionStatus {
+  PENDING
+  APPROVED
+  DECLINED
+  CANCELED
+}
+
+model Connections {
+  id        String   @id @default(uuid())
+  status        ConnectionStatus
+  requester     User @relation("requester", fields: [requesterId], references: [id])
+  requesterId   String
+  reciever      User @relation("reciever", fields: [recieverId], references: [id])
+  recieverId    String
+  createdAt     DateTime     @default(now())
+  updatedAt     DateTime     @default(now())
+  notifications Notification[]
+
+  @@unique([requesterId, recieverId], name: "composite_key")
+}
+
+
+model UserAddress {
+  id        String   @id @default(uuid())
+  country   String
+  city      String?
+  houseNo   String?
+  Profile   Profile  @relation(fields: [profileId], references: [id], onDelete: Cascade)
+  profileId String   @unique
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Education {
+  id        String  @id @default(uuid())
+  institute String
+  degree    String
+  startTime String?
+  endTime   String?
+  Profile   Profile @relation(fields: [profileId], references: [id], onDelete: Cascade)
+  profileId String
+}
+
+model Post {
+  id        String  @id @default(uuid())
+  title     String
+  image     String?
+  type      String
+  User      User? @relation(fields: [userId], references: [id], onDelete: Cascade)
+  userId    String?
+  Company   Company? @relation(fields: [companyId], references: [id], onDelete: Cascade)
+  companyId String?
+  likes   PostLikes[]
+  createdAt      DateTime     @default(now())
+}
+
+model PostLikes {
+  id        String  @id @default(uuid())
+  User      User? @relation(fields: [userId], references: [id], onDelete: Cascade)
+  userId    String?
+  type      String
+  Company   Company? @relation(fields: [companyId], references: [id], onDelete: Cascade)
+  companyId String?
+  Post      Post @relation(fields: [postId], references: [id], onDelete: Cascade)
+  postId    String
+  like      Boolean
+}
+
+model CompanyFollowers {
+  User      User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  userId    String
+  Company   Company @relation(fields: [companyId], references: [id], onDelete: Cascade)
+  companyId String
+  follow    Boolean
+  @@id([userId, companyId])
+}
+
+model WorkExperience {
+  id               String        @id @default(uuid())
+  jobTitle         String
+  companyName      String
+  jobType          JobType
+  workPlace_Type   WorkPlaceType
+  startTime        String?
+  endTime          String?
+  Profile          Profile       @relation(fields: [profileId], references: [id], onDelete: Cascade)
+  profileId        String
+  currentlyWorking Boolean       @default(false)
+}
+
+enum OrganizationType {
+  SERVICES_BASED
+  PRODUCTS_BASED
+}
+
+model Job {
+  id             String       @id @default(uuid())
+  jobTitle       String?
+  jobType        String
+  workplaceType  String
+  endTime        DateTime
+  location       String
+  skills         String[]
+  payRate        String
+  minExperience  Int
+  maxExperience  Int?
+  description    String?
+  applicantCount Int          @default(0)
+  jobStatus      JobStatus
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+  company        Company      @relation(fields: [companyId], references: [id])
+  companyId      String
+  AppliedJob     AppliedJob[]
+}
+
+model AppliedJob {
+  id          String   @id @default(uuid())
+  name        String
+  email       String
+  mobilePhone String?
+  resume      String
+  User        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  userId      String
+  Job         Job      @relation(fields: [jobId], references: [id], onDelete: Cascade)
+  jobId       String
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model Event {
+  id        String   @id @default(uuid())
+  title     String
+  logo      String 
+  User      User     @relation(fields: [organizer], references: [id], onDelete: Cascade)
+  organizer String
+  eventType EventType   
+  timezone  String
+  startTime String
+  endTime   String
+  startDate String
+  endDate   String
+  description String?
+  topic     String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  speakers  EventSpeakers[]
+  attendes  EventAttendes[]
+  notifications Notification[]
+}
+
+model EventAttendes {
+  id        String   @id @default(uuid())
+  event       Event   @relation(fields: [eventId], references: [id], onDelete: Cascade)
+  eventId     String
+  attende     User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  userId      String
+  attending   Boolean? @default(true)
+  @@unique([userId, eventId], name: "composite_key")
+}
+
+model EventSpeakers {
+  event       Event   @relation(fields: [eventId], references: [id], onDelete: Cascade)
+  eventId     String
+  speaker     User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  userId      String
+  @@id([eventId, userId])
+}
+
+enum EventType {
+  ONLINE
+  OFFLINE
+}
+
+enum Role {
+  USER
+  COMPANY
+}
+
+enum JobStatus {
+  ACTIVE
+  INACTIVE
+  DELETE
+}
+
+enum AccountType {
+  LINKEDIN
+}
+
+enum JobType {
+  HOURLY
+  FULLTIME
+  PARTTIME
+  CONTRACT
+}
+
+enum WorkPlaceType {
+  ONSITE
+  REMOTE
+  HYBRID
+}

@@ -1,0 +1,17 @@
+@media only screen and (max-width: 1600px){
+    .avatarpic{
+   height:  48px;
+   width : 48px;
+    }
+    .primary{
+        font-size: 12px;
+        padding-left: 0px;
+    }
+    .secondary{
+        font-size:  10px ;
+        padding-left: 0px;
+    }
+    .icons{
+        padding-top: 2px;
+    }
+}
